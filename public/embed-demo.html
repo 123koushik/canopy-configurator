@@ -1,0 +1,3 @@
+<!doctype html><title>Embed demo</title><h2>Host page (e.g. Shopify product page)</h2>
+<iframe src="/?embed=1" title="Configurator" style="width:100%;height:820px;border:0" allow="fullscreen"></iframe>
+<script>addEventListener('message',e=>{if(e.data?.type==='configurator:add-to-cart')console.log('host would POST to /cart/add.js',e.data.payload)})</script>
